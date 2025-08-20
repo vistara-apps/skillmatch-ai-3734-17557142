@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "SkillMatch AI is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://37341628-d4fa-4c5b-9949-23cebd27e611.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://37341628d4fa4c5b994923cebd27e611-y0wy-2hlogkewb-vistara.vercel.app",
+    "splashImageUrl": "https://37341628d4fa4c5b994923cebd27e611-y0wy-2hlogkewb-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://37341628d4fa4c5b994923cebd27e611-y0wy-2hlogkewb-vistara.vercel.app/image.png",
     "tagline": "SkillMatch AI",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://37341628d4fa4c5b994923cebd27e611-y0wy-2hlogkewb-vistara.vercel.app/screenshot.png",
+      "https://37341628d4fa4c5b994923cebd27e611-y0wy-2hlogkewb-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://37341628-d4fa-4c5b-9949-23cebd27e611.vistara.dev/api/webhook"
+    "webhookUrl": "https://37341628d4fa4c5b994923cebd27e611-y0wy-2hlogkewb-vistara.vercel.app/api/webhook"
   }
 }
